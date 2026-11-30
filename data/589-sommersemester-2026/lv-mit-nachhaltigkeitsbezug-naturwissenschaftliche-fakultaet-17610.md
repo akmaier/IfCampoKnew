@@ -5,7 +5,7 @@ campo_segment: "title:17610"
 campo_path: "title:17593|title:17604|title:17610"
 campo_permalink: "https://www.campo.fau.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&periodId=589&path=title:17593|title:17604|title:17610"
 po_version_count: 0
-course_count: 39
+course_count: 40
 ---
 
 # LV mit Nachhaltigkeitsbezug, Naturwissenschaftliche Fakultät
@@ -14,7 +14,7 @@ course_count: 39
 
 _Section: Lehrveranstaltungen mit Nachhaltigkeitsbezug_  
 
-## Veranstaltungen (39)
+## Veranstaltungen (40)
 
 ### Orientierungsmodul: Interkindom communication via extracellular vesicles - Seminar und Übung
 
@@ -202,6 +202,23 @@ _Section: Lehrveranstaltungen mit Nachhaltigkeitsbezug_
 
 - **Segment:** `exam:15732903` · **unitId:** `93336`
 - **Katalog-Permalink:** <https://www.campo.fau.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&periodId=589&path=title:17593|title:17604|title:17610|exam:13836199|exam:15732903>
+- **Veranstaltungs-Permalink:** <https://www.campo.fau.de:443/qisserver/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=93336&periodId=589>
+
+- **Veranstaltungsart:** Masterseminar
+- **ECTS-Punkte:** 5.0
+- **Unterrichtssprache:** Deutsch oder Englisch
+- **Turnus:** in jedem Semester
+
+#### Termine
+
+| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
+|---|---|---|---|---|
+| 14-täglich | Do | 09:00–13:00 | 16.04.2026–09.07.2026 | 55801.00.215 (00.215 Seminarraum) |
+
+### HS-MA - Hauptseminar Master Kulturgeographie - Masterseminar
+
+- **Segment:** `exam:17987325` · **unitId:** `93336`
+- **Katalog-Permalink:** <https://www.campo.fau.de/qisserver/pages/cm/exa/coursecatalog/showCourseCatalog.xhtml?_flowId=showCourseCatalog-flow&periodId=589&path=title:17593|title:17604|title:17610|exam:13836201|exam:17987325>
 - **Veranstaltungs-Permalink:** <https://www.campo.fau.de:443/qisserver/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=93336&periodId=589>
 
 - **Veranstaltungsart:** Masterseminar

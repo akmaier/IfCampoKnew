@@ -2,7 +2,7 @@
 kind: "campo-pflichtmodule-aus-po"
 po_files_with_pflicht_modules: 694
 total_pflicht_modules: 6317
-scraped_at: 2026-11-23T20:01:46+00:00
+scraped_at: 2026-11-30T18:42:37+00:00
 ---
 
 # Pflichtmodule — direkt aus PO-Anlagen extrahiert

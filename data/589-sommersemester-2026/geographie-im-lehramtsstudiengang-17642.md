@@ -2249,7 +2249,7 @@ _Section: Studiengänge der Naturwissenschaftlichen Fakultät_
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Di | Di | — | — | — |
+| Do | Do | — | — | — |
 
 ### 44441 Vorlesung: PG Vertieft oder Regionale Geographie - Leistung
 
@@ -2263,7 +2263,7 @@ _Section: Studiengänge der Naturwissenschaftlichen Fakultät_
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Di | Di | — | — | — |
+| Do | Do | — | — | — |
 
 ### 44442 Forschungskolloquium: PG Vertieft oder Regionale Geographie - Leistung
 
