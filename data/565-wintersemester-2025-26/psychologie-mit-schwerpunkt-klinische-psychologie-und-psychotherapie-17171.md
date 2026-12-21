@@ -209,7 +209,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| wöchentlich | Di | 14:15–15:45 | 14.10.2025–03.02.2026 | 54301.02.313 ( 02.313 Seminarraum) |
+| wöchentlich | Fr | 14:00–18:30 | 24.10.2025–28.11.2025 | 53101.02.206 (CCC 2.206 Übungsraum, Seminarraum) |
 
 ### Berufsqualifizierende Tätigkeit [II]: HS - Vertiefte Praxis der Psychotherapie 3 - Fallarbeit 3: Kinder und Jugendliche - Hauptseminar
 
@@ -226,7 +226,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| wöchentlich | Di | 14:15–15:45 | 14.10.2025–03.02.2026 | 54301.02.313 ( 02.313 Seminarraum) |
+| wöchentlich | Fr | 14:00–18:30 | 24.10.2025–28.11.2025 | 53101.02.206 (CCC 2.206 Übungsraum, Seminarraum) |
 
 ### Berufsqualifizierende Tätigkeit [II]: Vertiefte  Praxis der Psychotherapie 2  - Hauptseminar
 
@@ -243,9 +243,8 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Do | 09:00–18:00 | 09.10.2025 | 54301.02.313 ( 02.313 Seminarraum) |
-| Einzeltermin | Fr | 09:00–13:00 | 10.10.2025 | 54301.02.313 ( 02.313 Seminarraum) |
-| Einzeltermin | Sa | 09:00–16:00 | 08.11.2025 | 54301.02.313 ( 02.313 Seminarraum) |
+| Blockveranstaltung | — | 09:00–16:00 | 26.02.2026–27.02.2026 | 54301.02.219 ( 02.219 Seminarraum, Nägelsbachstr. 49b) |
+| Einzeltermin | Mo | 09:00–16:00 | 09.03.2026 | 54301.02.219 ( 02.219 Seminarraum, Nägelsbachstr. 49b) |
 
 ### Berufsqualifizierende Tätigkeit [II]: Vertiefte  Praxis der Psychotherapie 3 - HS: Fallarbeit 1: Erwachsene/Ältere 1 - Hauptseminar
 

@@ -890,12 +890,12 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 12:00–16:00 | 17.10.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 21.11.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 12.12.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 09.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 23.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Mo | 18:00–21:00 | 26.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
+| Einzeltermin | Fr | 12:00–18:00 | 31.10.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 14.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 28.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 12.12.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 16.01.2026 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 30.01.2026 | — |
 
 ### BA 3. FS: Projektseminar #1 - Projektseminar
 
@@ -912,12 +912,12 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 12:00–16:00 | 17.10.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 21.11.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 12.12.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 09.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 23.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Mo | 18:00–21:00 | 26.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
+| Einzeltermin | Fr | 12:00–18:00 | 31.10.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 14.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 28.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 12.12.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 16.01.2026 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 30.01.2026 | — |
 
 ### BA 3. FS: Projektseminar #1 - Projektseminar
 
@@ -934,12 +934,12 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 12:00–16:00 | 17.10.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 21.11.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 12.12.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 09.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 23.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Mo | 18:00–21:00 | 26.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
+| Einzeltermin | Fr | 12:00–18:00 | 31.10.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 14.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 28.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 12.12.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 16.01.2026 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 30.01.2026 | — |
 
 ### BA 3. FS: Projektseminar #1 - Projektseminar
 
@@ -956,12 +956,12 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 12:00–16:00 | 17.10.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 21.11.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 12.12.2025 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 09.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Fr | 10:00–16:00 | 23.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
-| Einzeltermin | Mo | 18:00–21:00 | 26.01.2026 | 05801.U1.027 (Experimentiertheater Theater- und Medienwissenschaft) |
+| Einzeltermin | Fr | 12:00–18:00 | 31.10.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 14.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 28.11.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 12.12.2025 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 16.01.2026 | — |
+| Einzeltermin | Fr | 12:00–18:00 | 30.01.2026 | — |
 
 ### BA 3. FS: Vorlesung Mediengeschichte - Vorlesung
 
@@ -1355,14 +1355,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 - **Veranstaltungsart:** Oberseminar
 - **ECTS-Punkte:** 5.0
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** nur im Sommersemester
-
-#### Termine
-
-| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
-|---|---|---|---|---|
-| wöchentlich | Mi | 12:00–14:00 | 15.10.2025–04.02.2026 | 05902.00.015 ( 00.15 PSG) |
 
 ### BA 6. FS: Oberseminar Praxisreflexion - Oberseminar
 
@@ -1372,14 +1365,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 - **Veranstaltungsart:** Oberseminar
 - **ECTS-Punkte:** 5.0
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** nur im Sommersemester
-
-#### Termine
-
-| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
-|---|---|---|---|---|
-| wöchentlich | Mi | 12:00–14:00 | 15.10.2025–04.02.2026 | 05902.00.015 ( 00.15 PSG) |
 
 ### BA-3 Modernes Chinesisch: Hören und Sprechen (Seminar) - Seminar
 

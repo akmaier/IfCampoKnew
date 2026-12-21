@@ -3034,8 +3034,11 @@ _Section: Studiengänge der Naturwissenschaftlichen Fakultät_
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 09:45–11:15 | 18.07.2025 | 21101.00.144 (LG 0.144 (38 Plätze) Übungsraum) |
-| wöchentlich | Do | 09:45–11:15 | 23.10.2025–05.02.2026 | 20301.U1.030 (U1.030 Seminarraum (30)) |
+| 14-täglich | Fr | 12:00–16:00 | 31.10.2025–06.02.2026 | 20301.01.029 (1.029 Seminarraum (40)) |
+| Einzeltermin | Fr | 12:00–16:00 | 07.11.2025 | 20301.01.033 (1.033 Seminarraum (40)) |
+| Einzeltermin | Fr | 12:00–16:00 | 21.11.2025 | 20301.01.021 (1.021 Computerseminarraum (25)) |
+| Einzeltermin | Fr | 12:00–16:00 | 05.12.2025 | 20301.01.021 (1.021 Computerseminarraum (25)) |
+| Einzeltermin | Fr | 12:00–15:00 | 30.01.2026 | 20301.01.033 (1.033 Seminarraum (40)) |
 
 ### HS-LAGSMS - Hauptseminar Lehramt Grund- und Mittelschule - Seminar
 
@@ -3052,8 +3055,11 @@ _Section: Studiengänge der Naturwissenschaftlichen Fakultät_
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Einzeltermin | Fr | 09:45–11:15 | 18.07.2025 | 21101.00.144 (LG 0.144 (38 Plätze) Übungsraum) |
-| wöchentlich | Do | 09:45–11:15 | 23.10.2025–05.02.2026 | 20301.U1.030 (U1.030 Seminarraum (30)) |
+| 14-täglich | Fr | 12:00–16:00 | 31.10.2025–06.02.2026 | 20301.01.029 (1.029 Seminarraum (40)) |
+| Einzeltermin | Fr | 12:00–16:00 | 07.11.2025 | 20301.01.033 (1.033 Seminarraum (40)) |
+| Einzeltermin | Fr | 12:00–16:00 | 21.11.2025 | 20301.01.021 (1.021 Computerseminarraum (25)) |
+| Einzeltermin | Fr | 12:00–16:00 | 05.12.2025 | 20301.01.021 (1.021 Computerseminarraum (25)) |
+| Einzeltermin | Fr | 12:00–15:00 | 30.01.2026 | 20301.01.033 (1.033 Seminarraum (40)) |
 
 ### KlGl-Sem-1 - Kleines Geländeseminar 1-tägig - Exkursion
 

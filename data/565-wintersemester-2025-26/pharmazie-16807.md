@@ -1004,18 +1004,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 - **Veranstaltungsart:** Vorlesung mit Übung
 - **ECTS-Punkte:** 3.0
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** in jedem Semester
-
-#### Termine
-
-| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
-|---|---|---|---|---|
-| Einzeltermin | Mi | 12:15–14:30 | 15.10.2025 | 01101.00.040 (Ks Wasserturmstr. 3/5) |
-| wöchentlich | Mi | 12:15–13:45 | 22.10.2025–04.02.2026 | 01101.00.[Telefon entfernt].00.040 (Ks Wasserturmstr. 3/5) |
-| wöchentlich | Mi | 10:00–12:00 | 05.11.2025–19.11.2025 | 01101.00.040 (Ks Wasserturmstr. 3/5) |
-| Einzeltermin | Mi | 10:00–12:00 | 17.12.2025 | 01101.00.040 (Ks Wasserturmstr. 3/5) |
-| wöchentlich | Mi | 10:00–12:00 | 14.01.2026–11.02.2026 | 01101.00.040 (Ks Wasserturmstr. 3/5) |
 
 ### MSM-ME5B-B1-S Drug Development - Biopharmazie (3./4. Stj.) - Seminar
 
@@ -1170,7 +1159,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 
 | Rhythmus | Tag | Zeit | Datum von–bis | Raum |
 |---|---|---|---|---|
-| Blockveranstaltung | — | 10:00–18:00 | 09.02.2026–13.02.2026 | 13002.00.571 (Kursraum F 00.571 (Pharmazeutische Biologie)) |
+| Blockveranstaltung | — | 10:00–18:00 | 16.02.2026–20.02.2026 | 13002.00.571 (Kursraum F 00.571 (Pharmazeutische Biologie)) |
 
 ### PBHÜ3 - Übungen Pharmazeutische Biologie III: (Biologische und Phytochemische Untersuchungen) Phytochemie - Übung
 
@@ -1478,18 +1467,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 - **Veranstaltungs-Permalink:** <https://www.campo.fau.de:443/qisserver/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=86146&periodId=565>
 
 - **Veranstaltungsart:** Klausurenkurs
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** nur im Wintersemester
-
-#### Termine
-
-| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
-|---|---|---|---|---|
-| Einzeltermin | Mi | 13:15–17:00 | 07.01.2026 | 13301.01.0331 (C2 - Chemikum) |
-| Einzeltermin | Do | 14:00–16:00 | 08.01.2026 | 13301.01.0241 (C4 - Chemikum) |
-| Einzeltermin | Fr | 13:45–15:00 | 09.01.2026 | 13301.01.0241 (C4 - Chemikum) |
-| Einzeltermin | Do | 11:15–13:00 | 29.01.2026 | 13003.00.877 (HC Hörsaal - Biologikum (Vorbelegungsrechte des Dept. Biologie im SoSe bis 31.01., im WiSe bis 15.08.)) |
-| Einzeltermin | Do | 13:15–18:00 | 29.01.2026 | 13003.00.877 (HC Hörsaal - Biologikum (Vorbelegungsrechte des Dept. Biologie im SoSe bis 31.01., im WiSe bis 15.08.)) |
 
 ### Vorl1Ges - Geschichte der Naturwissenschaften unter besonderer Berücksichtigung der Pharmazie - Vorlesung
 
@@ -1594,7 +1572,7 @@ Die FAU bietet Ihnen mit über 275 Studiengängen eine inspirierende Lernumgebun
 | wöchentlich | Do | 09:00–10:00 | 23.10.2025–05.02.2026 | 13301.01.0331 (C2 - Chemikum) |
 | wöchentlich | Di | 09:00–10:00 | 21.10.2025–03.02.2026 | 13301.01.0331 (C2 - Chemikum) |
 
-## Veranstaltungen — querverknüpft via Modul/Studiengang-Zuordnung (327)
+## Veranstaltungen — querverknüpft via Modul/Studiengang-Zuordnung (328)
 
 _Diese Veranstaltungen erscheinen im Campo-Katalog **nicht** unter diesem Studiengang, sind aber in der Organisationseinheit-Liste der jeweiligen Detail-Seite diesem Studiengang zugeordnet (typisch für tief liegende Wahl- und Querschnitts-Lehrveranstaltungen)._
 
@@ -2480,14 +2458,7 @@ _Diese Veranstaltungen erscheinen im Campo-Katalog **nicht** unter diesem Studie
 
 - **Veranstaltungsart:** Übung
 - **ECTS-Punkte:** 2.5
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** nur im Wintersemester
-
-#### Termine
-
-| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
-|---|---|---|---|---|
-| wöchentlich | Di | 09:45–11:15 | 21.10.2025–03.02.2026 | 21101.05.153 (LG 5.153 (24 Plätze) Seminarraum) |
 
 ### Deutsch B2: Phonetik (Aussprachetraining) — Übung
 
@@ -2553,7 +2524,6 @@ _Diese Veranstaltungen erscheinen im Campo-Katalog **nicht** unter diesem Studie
 
 - **Veranstaltungsart:** Übung
 - **ECTS-Punkte:** 2.5
-- **Unterrichtssprache:** Deutsch
 - **Turnus:** in jedem Semester
 
 ### Deutsch C1: Allgemeinkurs — Übung
@@ -4934,6 +4904,22 @@ _Diese Veranstaltungen erscheinen im Campo-Katalog **nicht** unter diesem Studie
 |---|---|---|---|---|
 | wöchentlich | Mo | 10:15–11:45 | 13.10.2025–02.02.2026 | 54606.02.002 (F 22 (IFA)) |
 | wöchentlich | Mi | 12:15–13:45 | 15.10.2025–04.02.2026 | 54606.02.002 (F 22 (IFA)) |
+
+### Parcours grammatical III — Übung
+
+- **Segment:** `unit:90471` · **unitId:** `90471`
+- **Veranstaltungs-Permalink:** <https://www.campo.fau.de:443/qisserver/pages/startFlow.xhtml?_flowId=detailView-flow&unitId=90471&periodId=565>
+
+- **Veranstaltungsart:** Übung
+- **ECTS-Punkte:** 3.0
+- **Unterrichtssprache:** Französisch
+- **Turnus:** in jedem Semester
+
+#### Termine
+
+| Rhythmus | Tag | Zeit | Datum von–bis | Raum |
+|---|---|---|---|---|
+| wöchentlich | Di | 08:15–09:45 | 14.10.2025–03.02.2026 | 05203.02.215 (SZ 02.215 (Bismarckstr. 10) Belegung nur nach Rücksprache mit der Raumverantwortlichen) |
 
 ### Persisch I — Übung
 
