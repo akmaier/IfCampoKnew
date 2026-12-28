@@ -1,7 +1,7 @@
 ---
 period_id: 589
 period_name: "Sommersemester 2026"
-program_count: 11
+program_count: 21
 ---
 
 # Sommersemester 2026 — Studiengänge
@@ -21,6 +21,16 @@ Dieses Verzeichnis enthält pro Campo-Studiengang **eine** Markdown-Datei mit al
 - [Veranstaltungen aus zentralen wissenschaftlichen Einrichtungen / interdisziplinäre Veranstaltungen](veranstaltungen-aus-zentralen-wissenschaftlichen-einrichtungen-interdisziplinaere-veranstaltun-17986.md)
 - [Wissenschaftsreflexion & Studienerfolg](wissenschaftsreflexion-studienerfolg-17990.md)
 
-## Frühstudium
+## Studiengänge der Medizinischen Fakultät
 
-- [- Frühstudium -](fruehstudium-13837955.md)
+- [Advanced Healthcare - Interprofessionelle Gesundheitsversorgung](advanced-healthcare-interprofessionelle-gesundheitsversorgung-17978.md)
+- [Advanced ImmunoMedicine](advanced-immunomedicine-17974.md)
+- [Hebammenwissenschaft](hebammenwissenschaft-17980.md)
+- [Logopädie](logopaedie-17975.md)
+- [Medical Process Management](medical-process-management-17979.md)
+- [Medizin](medizin-17973.md)
+- [Medizin Erlangen/Bayreuth](medizin-erlangen-bayreuth-17976.md)
+- [Molecular Medicine](molecular-medicine-17982.md)
+- [Molekulare Medizin](molekulare-medizin-17977.md)
+- [Zahnerhaltung](zahnerhaltung-17972.md)
+- [Zahnmedizin](zahnmedizin-17981.md)
